@@ -1,0 +1,36 @@
+# config.yaml
+
+# Order in which routing rules are applied
+rules_order:
+  - header
+  - cookie
+  - ip
+  - percentage
+
+# Cookie-based sticky session settings
+cookie:
+  enabled: true
+  name: "pricing_version"
+  max_age: 604800   # 7 days in seconds
+
+# Header-based routing
+header:
+  enabled: true
+  name: "X-Version"   # custom request header
+  values:
+    blue: "blue"
+    green: "green"
+
+# IP-based routing rules
+ip:
+  enabled: true
+  rules:
+    "127.0.0.1": "green"   # local requests go to green
+    "192.168.1.*": "blue"  # home network range to blue
+
+# Percentage-based traffic split
+percentage:
+  enabled: true
+  weights:
+    blue: 70
+    green: 30

@@ -1,0 +1,39 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price": 10,
+      "currency": "USD",
+      "features": [
+        "Access to basic features",
+        "Community support",
+        "Single user"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro Plan",
+      "price": 20,
+      "currency": "USD",
+      "features": [
+        "Everything in Basic",
+        "Priority email support",
+        "Multi-user support",
+        "Standard analytics"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Plan",
+      "price": 50,
+      "currency": "USD",
+      "features": [
+        "Everything in Pro",
+        "Dedicated support manager",
+        "Custom solutions",
+        "Uptime SLA"
+      ]
+    }
+  ]
+}

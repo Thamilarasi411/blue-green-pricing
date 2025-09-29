@@ -1,0 +1,39 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price": 12,
+      "currency": "USD",
+      "features": [
+        "Access to core features",
+        "Email support",
+        "Single user account"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro Plan",
+      "price": 25,
+      "currency": "USD",
+      "features": [
+        "Everything in Basic",
+        "Priority email + chat support",
+        "Multi-user access",
+        "Advanced analytics"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Plan",
+      "price": 60,
+      "currency": "USD",
+      "features": [
+        "Everything in Pro",
+        "Dedicated account manager",
+        "Custom integrations",
+        "24/7 phone support"
+      ]
+    }
+  ]
+}
